@@ -1,44 +1,34 @@
 
-```shell
-~ $ whoami
+# Raul Gardea
 
-    RAUL GARDEA
-    Senior Full-Stack Engineer
+**Full-stack engineering / Product development / Cloud applications**
 
-~ $ cat about.txt
+> I work across the frontend and backend, with an interest in clean interfaces, reliable services, and practical software architecture.
 
-    Building software from interface to infrastructure.
-
-~ $ status
-
-    Always building. Always refining.
+```typescript
+const stack = {
+  frontend: ["React", "TypeScript", "JavaScript"],
+  backend:  ["Python", "FastAPI", "REST APIs"],
+  data:     ["PostgreSQL", "Redis"],
+  cloud:    ["AWS", "Docker", "Kubernetes"]
+};
 ```
 
-I enjoy working across the stack, connecting thoughtful user
-experiences with reliable backend systems.
+## From interface to infrastructure
 
-### The stack behind my work
+<p align="center">
+  <strong>UI &nbsp; → &nbsp; API &nbsp; → &nbsp; DATA &nbsp; → &nbsp; CLOUD</strong>
+</p>
 
-`React` `TypeScript` `JavaScript` `Python` `FastAPI`
-`PostgreSQL` `Redis` `AWS` `Docker` `Kubernetes`
+I like building reusable components, designing clear API
+contracts, and making applications easier to operate
+and maintain.
 
----
-
-**Interfaces**
-
-Reusable components, responsive applications,
-and frontend architecture.
-
-**Services**
-
-REST APIs, application workflows, integrations,
-and backend reliability.
-
-**Infrastructure**
-
-Distributed systems, caching, cloud services,
-and application performance.
+Here you'll find a space for personal projects, technical
+notes, and experiments across the stack.
 
 ---
 
-<sub>Write code that's easy to understand, maintain, and improve.</sub>
+<p align="center">
+  <em>Build thoughtfully. Improve continuously.</em>
+</p>

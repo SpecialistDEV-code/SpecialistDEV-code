@@ -1,16 +1,44 @@
-## Hi there 👋
 
-<!--
-**SpecialistDEV-code/SpecialistDEV-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```shell
+~ $ whoami
 
-Here are some ideas to get you started:
+    RAUL GARDEA
+    Senior Full-Stack Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+~ $ cat about.txt
+
+    Building software from interface to infrastructure.
+
+~ $ status
+
+    Always building. Always refining.
+```
+
+I enjoy working across the stack, connecting thoughtful user
+experiences with reliable backend systems.
+
+### The stack behind my work
+
+`React` `TypeScript` `JavaScript` `Python` `FastAPI`
+`PostgreSQL` `Redis` `AWS` `Docker` `Kubernetes`
+
+---
+
+**Interfaces**
+
+Reusable components, responsive applications,
+and frontend architecture.
+
+**Services**
+
+REST APIs, application workflows, integrations,
+and backend reliability.
+
+**Infrastructure**
+
+Distributed systems, caching, cloud services,
+and application performance.
+
+---
+
+<sub>Write code that's easy to understand, maintain, and improve.</sub>
